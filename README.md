@@ -109,6 +109,90 @@ Fur browser-kaaga: [http://127.0.0.1:5000](http://127.0.0.1:5000)
 
 ---
 
+## 🖥️ CLI Dashboard: Ku qor natiijooyinka HIBP-ga gacanta
+
+Haddii aadan haysan HIBP API key (lacag-bixin), waxaad isticmaali kartaa bogga kale ee tool-ka:
+
+```bash
+python manual_checker.py
+```
+
+Waxay kuu ogolaanaysaa inaad:
+- Gashato natiijooyinka ka yimid [haveibeenpwned.com](https://haveibeenpwned.com).
+- Ku darto email/phone/username kasta.
+- Soo saarto report **CSV** + **JSON** oo nadiif ah.
+
+Tusaale isticmaalka:
+1. Tag [haveibeenpwned.com](https://haveibeenpwned.com).
+2. Ku qor email-kaaga/phone-kaaga.
+3. Ula jeedso natiijooyinka (magaca breach-ka, domain, taariikhda, xogta la qabsaday).
+4. Ku qor `manual_checker.py` marka kuu weyddiiyey.
+5. Waa la soo saari doonaa `manual_breach_report.csv` iyo `manual_breach_report.json`.
+
+---
+
+## 🕵️ OSINT Tools: holehe + sherlock
+
+Qalabkan waxaa loogu talagalay **research & self-checking** sharci ahaan. Ha isticmaalin si sharci-darro ah.
+
+### holehe — Email registration lookup
+
+Hubi halka email-kaagu uu ku diiwaan gashan yahay (120+ site):
+
+```bash
+cd tools
+# haddii aan la soo celin
+source ../venv/bin/activate
+holehe suxufi34@gmail.com
+```
+
+Calaamado:
+- `[+]` Email waa la isticmaalay.
+- `[-]` Email ma jiro.
+- `[x]` Rate limit ama ma aqoonsan.
+
+### sherlock — Username lookup across social networks
+
+First, install if not already done:
+
+```bash
+git clone --depth 1 https://github.com/sherlock-project/sherlock.git tools/sherlock
+source venv/bin/activate
+cd tools/sherlock
+pip install poetry-core
+pip install -e .
+```
+
+Ka dib:
+
+```bash
+source venv/bin/activate
+sherlock your_username --print-found --no-color
+```
+
+Si uu natiijooyinka ugu soo saaro file:
+
+```bash
+sherlock your_username --output reports/
+```
+
+### Run all tools quickly (Linux/macOS)
+
+```bash
+chmod +x run_tools.sh
+./run_tools.sh suxufi34@gmail.com your_username
+```
+
+---
+
+## ⚠️ Xusuusin Muhiim ah
+
+- **HIBP API** wuxuu u baahan yahay key (lacag-bixin), sidaas dartood app-ka ugu weyn ee shidan yahaa wuxuu u baahan yahay inaad key adigaa hesho.
+- Fadlan ha isticmaalin qalabkan kuwa kale oo aan la idmin si sharci-darro ah.
+- `config.json` ma galo GitHub thanks to `.gitignore`.
+
+---
+
 ## License
 
 MIT — isticmaal si sharci ahaan oo xogtaada gaarka ah ku baadhitaanka.
