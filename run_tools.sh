@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # run_tools.sh
 # Soo koobid: ./run_tools.sh <email> <username>
-# Tusaale:    ./run_tools.sh suxufi34@gmail.com myusername
+# Tusaale:    ./run_tools.sh your_email@example.com myusername
 
 set -e
 

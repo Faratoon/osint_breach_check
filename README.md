@@ -180,7 +180,7 @@ sherlock your_username --output reports/
 
 ```bash
 chmod +x run_tools.sh
-./run_tools.sh suxufi34@gmail.com your_username
+./run_tools.sh your_email@example.com your_username
 ```
 
 ---
