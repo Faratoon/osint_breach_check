@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h2>📊 Natiijooyinka</h2>
+
+    <div class="export-actions">
+        <a class="btn btn-secondary" href="{{ url_for('export_csv') }}">⬇️ Soo saar CSV</a>
+        <a class="btn btn-secondary" href="{{ url_for('export_json') }}">⬇️ Soo saar JSON</a>
+    </div>
+
+    {% for item in results %}
+        <div class="result-block">
+            <h3>Target: <code>{{ item.target }}</code></h3>
+
+            <!-- HIBP -->
+            {% set hibp = item.hibp %}
+            <div class="source-box">
+                <h4>Have I Been Pwned</h4>
+                {% if hibp.error %}
+                    <div class="alert alert-error">{{ hibp.error }}</div>
+                {% elif hibp.found %}
+                    <p class="status bad">⚠️ La heley {{ hibp.breaches | length }} breach(es).</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Magaca</th>
+                                <th>Domain</th>
+                                <th>Taariikhda</th>
+                                <th>Xogta La Qabsaday</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for breach in hibp.breaches %}
+                            <tr>
+                                <td><strong>{{ breach.Name }}</strong><br><small>{{ breach.Title }}</small></td>
+                                <td>{{ breach.Domain or '-' }}</td>
+                                <td>{{ breach.BreachDate or '-' }}</td>
+                                <td>{{ breach.DataClasses | join(', ') }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                {% else %}
+                    <p class="status good">✅ Ma jiro natiijo HIBP-ga ku jirta.</p>
+                {% endif %}
+            </div>
+
+            <!-- DeHashed -->
+            {% if item.dehashed is not none %}
+            <div class="source-box">
+                <h4>DeHashed</h4>
+                {% if item.dehashed.error %}
+                    <div class="alert alert-error">{{ item.dehashed.error }}</div>
+                {% elif item.dehashed.found %}
+                    <p class="status bad">⚠️ La heley {{ item.dehashed.total }} natiijo DeHashed.</p>
+                    <p><em>Waxaa la muujinayaa {{ item.dehashed.entries | length }} ka mid ah:</em></p>
+                    <div class="entries">
+                        {% for entry in item.dehashed.entries %}
+                            <details>
+                                <summary>{{ entry.database_name or 'Unknown database' }} — {{ entry.email or entry.username or 'no email/user' }}</summary>
+                                <ul>
+                                    {% for key in ['email','username','name','phone','ip_address','address','password'] %}
+                                        {% if entry.get(key) %}
+                                            <li><strong>{{ key }}:</strong> {{ entry[key] }}</li>
+                                        {% endif %}
+                                    {% endfor %}
+                                    {% for key, value in entry.items() %}
+                                        {% if key not in ['email','username','name','phone','ip_address','address','password'] and value %}
+                                            <li><strong>{{ key }}:</strong> {{ value }}</li>
+                                        {% endif %}
+                                    {% endfor %}
+                                </ul>
+                            </details>
+                        {% endfor %}
+                    </div>
+                {% else %}
+                    <p class="status good">✅ Ma jiro natiijo DeHashed-ka ku jirta.</p>
+                {% endif %}
+            </div>
+            {% endif %}
+        </div>
+    {% endfor %}
+
+    <a class="btn btn-primary" href="{{ url_for('index') }}">🔙 Ku noqo</a>
+</section>
+{% endblock %}

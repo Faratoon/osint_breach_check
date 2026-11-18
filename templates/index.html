@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h2>📝 Gelinta Xogta</h2>
+
+    {% if error %}
+        <div class="alert alert-error">{{ error }}</div>
+    {% endif %}
+
+    <form action="/" method="post">
+        <label for="targets">Email, Phone, ama Username:</label>
+        <textarea id="targets" name="targets" rows="8" placeholder="tusaale@domain.com&#10;+252612345678&#10;tusaale_user" required></textarea>
+        <small>Mid kasta line kasta. Waxaad ku dari kartaa badan.</small>
+
+        <div class="checkbox-row">
+            <input type="checkbox" id="include_dehashed" name="include_dehashed" value="1" checked>
+            <label for="include_dehashed">Ku biir DeHashed haddii API key loo hagaajiyay</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary">🔍 Baadhi Breaches</button>
+    </form>
+</section>
+
+<section class="card help">
+    <h3>⚙️ Soo Koobid</h3>
+    <ul>
+        <li><strong>HIBP:</strong> Email breach checking. U baahan tahay API key.</li>
+        <li><strong>DeHashed:</strong> Email, phone, username. Adeeg lacag leh.</li>
+    </ul>
+    <p>Fiiri <code>README.md</code> si aad u hesho tilmaamo API key.</p>
+</section>
+{% endblock %}

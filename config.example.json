@@ -1,0 +1,5 @@
+{
+  "HIBP_API_KEY": "your-hibp-api-key-here",
+  "DEHASHED_EMAIL": "your-dehashed-login-email",
+  "DEHASHED_API_KEY": "your-dehashed-api-key"
+}
