@@ -198,46 +198,16 @@ chmod +x run_tools.sh
 Halkaan waxaad naga heli kartaa macluumaad dheeraad ah, waxbarasho, iyo update-yo:
 
 <p align="center">
-  <a href="https://chat.whatsapp.com/your-group-link" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Join%20Group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Group">
+  <a href="https://www.youtube.com/channel/UC7OY_kBXf3Xr8aDZoc6tXZQ" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-ISBAR%20AI%20Af--Soomaali-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel">
   </a>
-  <a href="https://t.me/your-telegram-channel" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-Join%20Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel">
+  <a href="https://somalilibrary.substack.com" target="_blank">
+    <img src="https://img.shields.io/badge/Substack-Somali%20Library-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack — Somali Library">
   </a>
-  <a href="https://t.me/your-free-ai-channel" target="_blank">
-    <img src="https://img.shields.io/badge/Free%20AI-Join%20Channel-FF6F61?style=for-the-badge&logo=telegram&logoColor=white" alt="Free AI Channel">
-  </a>
-  <a href="https://youtube.com/@your-channel" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel">
-  </a>
-  <a href="https://facebook.com/your-page" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-Soomaali%20Podcast-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Soomaali Podcast">
+  <a href="https://github.com/Faratoon" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Faratoon-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — Faratoon">
   </a>
 </p>
-
-### 🎓 Fasalada WhatsApp-ka — Quiz iyo Waxbarasho
-
-<p align="center">
-  <a href="https://chat.whatsapp.com/your-ai-chatbot-group" target="_blank">
-    <img src="https://img.shields.io/badge/🤖%20AI%20Chatbot%20Learning-Ku%20biir-8A2BE2?style=for-the-badge" alt="AI Chatbot Learning">
-  </a>
-  <a href="https://chat.whatsapp.com/your-ai-video-editing-group" target="_blank">
-    <img src="https://img.shields.io/badge/🎥%20AI%20Video%20Editing-Ku%20biir-FF1493?style=for-the-badge" alt="AI Video Editing">
-  </a>
-  <a href="https://chat.whatsapp.com/your-ai-automation-group" target="_blank">
-    <img src="https://img.shields.io/badge/🛠%20AI%20Automation%20in%20General-Ku%20biir-FFA500?style=for-the-badge" alt="AI Automation">
-  </a>
-</p>
-
-### 🌐 Profile Guud ee Author
-
-<p align="center">
-  <a href="https://linktr.ee/your-profile" target="_blank">
-    <img src="https://img.shields.io/badge/🌍%20Profile%20Guud-Booqo-000000?style=for-the-badge&logo=linktree&logoColor=white" alt="Profile Guud">
-  </a>
-</p>
-
-> 💡 **Talo:** Meesha ku qoran `your-group-link`, `your-channel`, iyo URL-yada kale waa placeholders. Ku beddel links-kaaga dhabta ah.
 
 ---
 
